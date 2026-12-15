@@ -1,0 +1,62 @@
+{
+  "total": {
+    "registros": 72,
+    "unidades": 213,
+    "ingresos": 80590,
+    "margen": 34370
+  },
+  "category": [
+    {
+      "nombre": "Calzado",
+      "ingresos": 35260
+    },
+    {
+      "nombre": "Ropa",
+      "ingresos": 23400
+    },
+    {
+      "nombre": "Accesorios",
+      "ingresos": 21930
+    }
+  ],
+  "months": [
+    {
+      "nombre": "2026-01",
+      "ingresos": 26110
+    },
+    {
+      "nombre": "2026-02",
+      "ingresos": 27540
+    },
+    {
+      "nombre": "2026-03",
+      "ingresos": 26940
+    }
+  ],
+  "product": [
+    {
+      "nombre": "Cinturon",
+      "unidades": 43
+    },
+    {
+      "nombre": "Playera",
+      "unidades": 38
+    },
+    {
+      "nombre": "Tenis",
+      "unidades": 38
+    },
+    {
+      "nombre": "Bolso",
+      "unidades": 33
+    },
+    {
+      "nombre": "Sandalias",
+      "unidades": 33
+    },
+    {
+      "nombre": "Sudadera",
+      "unidades": 28
+    }
+  ]
+}
